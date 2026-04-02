@@ -11,3 +11,32 @@ __pycache__/
 .DS_Store
 venv/
 generated/
+
+
+# --- AI/LLM Specific ---
+# 原始模型存放目录 (Llama 3.1 8B 约 5GB-15GB)
+Models/
+models/
+
+# 训练出的微调适配器/权重
+Fine_tuneModel/
+training_model/
+
+# 训练过程中的检查点 (Checkpoints)
+output/
+
+# Unsloth 专用缓存 (非常碎且多，不需要提交)
+unsloth_compiled_cache/
+
+# 这里的 .tutorial 文件夹包含大量说明图片，建议也忽略
+.tutorial/
+
+# --- Python / Jupyter ---
+# 忽略所有图片输出 (如果你不想把运行结果图存入 Git)
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Jupyter 运行时的自动备份
+.ipynb_checkpoints/
